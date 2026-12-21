@@ -1,8 +1,6 @@
 name: Testoria quiz
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 jobs:
@@ -16,5 +14,5 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           PLAY_URL: ${{ vars.PLAY_URL }}
-          INTERVAL_MIN: "10"
+          INTERVAL_MIN: "30"
           PROMO_EVERY: "6"
